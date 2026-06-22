@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "title": "WuzzKang",
+    "theme": "light"
+  },
+  "content": {
+    "hero": {
+      "heading": "Inovasi Teknologi",
+      "subheading": "Membantu startup teknologi meningkatkan efisiensi dan produktivitas dengan solusi modern",
+      "cta_text": "Mulai"
+    }
+  },
+  "features": [
+    {
+      "icon": "🚀",
+      "title": "Kecepatan",
+      "desc": "Meningkatkan kecepatan dan efisiensi dalam pengembangan produk teknologi"
+    },
+    {
+      "icon": "💻",
+      "title": "Integrasi",
+      "desc": "Mengintegrasikan teknologi dengan bisnis untuk meningkatkan produktivitas"
+    },
+    {
+      "icon": "📊",
+      "title": "Analitik",
+      "desc": "Mengoptimalkan keputusan bisnis dengan analitik data yang akurat"
+    },
+    {
+      "icon": "📈",
+      "title": "Pertumbuhan",
+      "desc": "Membantu startup teknologi mencapai pertumbuhan yang berkelanjutan"
+    },
+    {
+      "icon": "👥",
+      "title": "Dukungan",
+      "desc": "Menyediakan dukungan teknis dan layanan pelanggan yang prima"
+    }
+  ]
+}
